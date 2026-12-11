@@ -24,6 +24,30 @@
           "value": "该问题询问每个本原三角剖分是否都有良着色，使其等周比低于一个与参数无关的常数。若答案为是，细分定理将同一上界推广到原猜想的整个三角剖分族。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero in a single coordinate is allowed with a unit in the other coordinate. Both coordinates zero fail the gcd premise. Parallel quotient edges are counted separately, including all three edges of the two-face case.",
+        "correspondence": {
+          "conclusion": "The existence of a strict real bound for one good coloring per primitive parameter is equivalent to the finiteness requested by the paper.",
+          "correspondence": "A finite nonempty good-coloring set for each parameter attains its minimum. A common strict bound bounds the minima, and a finite supremum allows a larger real bound for all minimizing colorings.",
+          "definitions": "The Eisenstein lattice, rotation quotient, good coloring and fold count are those of Definition Two dot One and Section Two, subsection Two. The paper gives the quotient face count as twice the parameter norm.",
+          "hypotheses": "The target uses every pair of signed integer coordinates with greatest common divisor one and assigns colors to the faces of the resulting quotient.",
+          "reviewer": "site-review-zN4NEgxxT-1aT0WbN3zXQI5ASVAUgBnPcq1DE6m2Xbw",
+          "scope": "This is the first question in Fernando and coauthors’ conclusion. Their subdivision corollary identifies it with Schwartz’s original conjecture. The second question concerns equality at the minimum fold count on doubled triangles.",
+          "source_statement": "The first unnumbered question of Section Six, printed page eleven, asks whether the supremum of the minimum ratios for primitive parameters is finite."
+        },
+        "dependencies": "Lean imports Mathlib and defines every geometric and coloring object used by the proposition in the target. The mathematical correspondence uses the finite group quotients, the face-count formula and the Four Color Theorem for existence of good colorings.",
+        "domains": "Coordinates are integers, face colors are Boolean, corner and fold counts are natural numbers, and the ratio and uniform bound are real.",
+        "evidence": {
+          "audit_sha256": "ac1387218e8bb6591dc9f14f4f9d10bfff596c7355d9593d1ff7338a89b4c971",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5ec78b139c2d283fc3f83329ea3e9b38cb1090894a9afa2de6df7401498a8a24"
+        },
+        "nonvacuity": "The paper’s four-color correspondence gives at least one good coloring for each finite sphere triangulation. The unit parameter supplies a nonempty parameter domain and identifies a positive denominator.",
+        "preparer": "site-publication-09768f0a6126f18fe208988eecac16ae9ad4c7db",
+        "reviewer": "site-review-zN4NEgxxT-1aT0WbN3zXQI5ASVAUgBnPcq1DE6m2Xbw",
+        "source_sha256": "282c2cba03e2818bcc82402e4945eda0f5c9f7a3dd57dcf39a2126e2da654eaf",
+        "target_digest": "412bb870138ed31cfab65909c49361000b473e117cd29fc1f4d89a02483d28c6"
+      },
       "source": {
         "authors": [
           "Lakshitha Fernando",
@@ -37,7 +61,7 @@
         "revision": "09768f0a6126f18fe208988eecac16ae9ad4c7db",
         "sha256": "282c2cba03e2818bcc82402e4945eda0f5c9f7a3dd57dcf39a2126e2da654eaf"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "412bb870138ed31cfab65909c49361000b473e117cd29fc1f4d89a02483d28c6"
     }
   }
